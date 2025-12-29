@@ -1,0 +1,44 @@
+
+============================================================
+Timestamp: 2025-12-23 14:51:07
+Ticket Text: Refund status query
+
+Intent: refund_request
+Priority: medium
+Auto Resolvable: True
+Recommended Action: auto_response
+KB Answer: Refunds are processed in 5–7 business days.
+------------------------------------------------------------
+
+============================================================
+Timestamp: 2025-12-23 16:24:06
+Ticket Text: Money deducted but recharge not successful.
+
+Intent: billing_issue
+Priority: medium
+Auto Resolvable: True
+Recommended Action: auto_response
+KB Answer: For billing issues, Contact our customer support.
+------------------------------------------------------------
+
+============================================================
+Timestamp: 2025-12-23 16:42:28
+Ticket Text: Please refund my money.
+
+Intent: refund_request
+Priority: high
+Auto Resolvable: True
+Recommended Action: auto_response
+KB Answer: Refunds are processed in 5–7 business days.
+------------------------------------------------------------
+
+============================================================
+Timestamp: 2025-12-23 22:13:33
+Ticket Text: Refund request
+
+Intent: refund_request
+Priority: high
+Auto Resolvable: True
+Recommended Action: auto_response
+KB Answer: Refunds are processed in 5–7 business days.
+------------------------------------------------------------
